@@ -37,6 +37,11 @@ step5: git commands:
 
 ![image](https://github.com/user-attachments/assets/27b70046-72af-43bd-b448-4a1dae666623)
 
+7) `git push`
+
+![image](https://github.com/user-attachments/assets/5a2d18d2-2bf4-4dc6-952d-e588721bf5a1)
+
+
 
 
 
