@@ -43,6 +43,14 @@ step5: git commands:
 
 
 
+when you already created a readmefile (solution):
+1)`git pull`
+2)`git pull origin main`
+3)`git pull origin main --allow-unrelated-histories`
+then after use command push `git push -u origin main`
+
+
+
 
 
 
