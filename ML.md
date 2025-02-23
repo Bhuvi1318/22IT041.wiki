@@ -10,7 +10,7 @@ step3: docker installation
 step 4: created dockerhub acccount
 username : Bhuvi1318
 
-step5: git commands: 
+step 5: git commands: 
 
 1) `git init` 
 
@@ -48,6 +48,14 @@ when you already created a readmefile (solution):
 2)`git pull origin main`
 3)`git pull origin main --allow-unrelated-histories`
 then after use command push `git push -u origin main`
+
+
+step 6: docker commands:
+1)`docker --version`
+
+![image](https://github.com/user-attachments/assets/a176fc0c-daf9-4394-8b7c-4218ddc9a1f9)
+
+
 
 
 
