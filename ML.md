@@ -11,16 +11,16 @@ username : Bhuvi1318
 
 step5: git commands:
 
-1)git init
+1)git init:
 ![image](https://github.com/user-attachments/assets/c8baf6d4-39bd-4fdf-93dc-e5dab6f9be74)
 
-2)git add
+2)git add:
 ![image](https://github.com/user-attachments/assets/1d00d454-9e9b-44ce-abe9-3e1b238a5638)
 
 3)git config : username and email
 ![image](https://github.com/user-attachments/assets/05ebc4c2-2bc9-4c9b-9df1-86ff91c3fcf5)
 
-4)git commit 
+4)git commit :
 ![image](https://github.com/user-attachments/assets/1e9395f6-ef2e-46fa-a970-ecd418705c7a)
 
 
