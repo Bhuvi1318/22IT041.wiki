@@ -29,6 +29,11 @@ step5: git commands:
 
 ![image](https://github.com/user-attachments/assets/1e9395f6-ef2e-46fa-a970-ecd418705c7a)
 
+5) `git log`
+
+![image](https://github.com/user-attachments/assets/ef91f591-de44-42a8-b97f-f8ec89acaf83)
+
+
 
 
 
