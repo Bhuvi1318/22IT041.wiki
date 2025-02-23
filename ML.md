@@ -33,6 +33,11 @@ step5: git commands:
 
 ![image](https://github.com/user-attachments/assets/ef91f591-de44-42a8-b97f-f8ec89acaf83)
 
+6) `git remote and branch`
+
+![image](https://github.com/user-attachments/assets/27b70046-72af-43bd-b448-4a1dae666623)
+
+
 
 
 
