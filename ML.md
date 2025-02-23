@@ -18,8 +18,8 @@ step5: git commands:
 2) `git add`
 ![image](https://github.com/user-attachments/assets/1d00d454-9e9b-44ce-abe9-3e1b238a5638)
 
-3) `git config --global user.name "name"`
-`git config --global user.email "emailid"`
+3) `git config --global user.name "github_name"`
+`git config --global user.email "email_id"`
 ![image](https://github.com/user-attachments/assets/05ebc4c2-2bc9-4c9b-9df1-86ff91c3fcf5)
 4) `git commit`
 ![image](https://github.com/user-attachments/assets/1e9395f6-ef2e-46fa-a970-ecd418705c7a)
