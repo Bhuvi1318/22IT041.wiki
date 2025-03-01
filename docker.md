@@ -50,6 +50,13 @@
 
 ![image](https://github.com/user-attachments/assets/79fd04e8-4018-4751-814a-b676a73e2ec2)
 
+14) `docker run -d -p 41:80 docker/getting-started`
+
+![image](https://github.com/user-attachments/assets/e6acec7f-2d54-46ee-ab7f-f492eaf8b6e1)
+
+15) `-p host_port:container-port` 
+    `-p 41:80`
+
 
 
 
