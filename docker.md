@@ -65,6 +65,21 @@
 
 ![image](https://github.com/user-attachments/assets/fe9d422f-2568-4796-9868-e05d316325ce)
 
+PYTHON 
+
+1) `python -V`
+
+2) `pip install flask`
+
+3) `python <yourfilename.py>`
+
+4) ouput: 
+![image](https://github.com/user-attachments/assets/d5a5a469-20c4-4f8d-9457-eab5710ee61e)
+
+getdetails
+![Uploading image.png…]()
+
+
 
 
 
