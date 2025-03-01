@@ -16,7 +16,9 @@
 
 5) `docker images` == updated
 
-![image](https://github.com/user-attachments/assets/758a0466-0951-4884-bf09-ed53c2062d90)
+![image](https://github.com/user-attachments/assets/466705bd-1f55-43fd-be1a-eed6d68b7f92)
+
+
 
 
 
