@@ -34,6 +34,11 @@
 
 ![image](https://github.com/user-attachments/assets/9e7a298a-f64c-4ae9-b6d1-e952e0b415aa)
 
+10) `docker rm <cont_id>`  
+
+![image](https://github.com/user-attachments/assets/0faff37d-144a-4c16-870f-0d8769df09ac)
+
+
 
 
 
