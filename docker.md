@@ -14,6 +14,11 @@
 
 ![image](https://github.com/user-attachments/assets/71b586e0-8945-4b7e-8935-9fd5c9894160)
 
+5) `docker images` == updated
+
+![image](https://github.com/user-attachments/assets/758a0466-0951-4884-bf09-ed53c2062d90)
+
+
 
 
 
