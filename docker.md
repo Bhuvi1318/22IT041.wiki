@@ -10,6 +10,11 @@
 
 ![image](https://github.com/user-attachments/assets/57137fcf-c4ef-4065-9924-b9a8c5b37b83)
 
+4) `docker pull hello-world`
+
+![image](https://github.com/user-attachments/assets/71b586e0-8945-4b7e-8935-9fd5c9894160)
+
+
 
 
 
