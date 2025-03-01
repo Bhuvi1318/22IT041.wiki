@@ -76,7 +76,7 @@ PYTHON
 4) ouput: 
 ![image](https://github.com/user-attachments/assets/d5a5a469-20c4-4f8d-9457-eab5710ee61e)
 
-getdetails
+getdetails:
 ![image](https://github.com/user-attachments/assets/32480ff0-150c-435a-9425-19ffbe116ad5)
 
 
