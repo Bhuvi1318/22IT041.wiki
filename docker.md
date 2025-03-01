@@ -26,6 +26,15 @@
 
 ![image](https://github.com/user-attachments/assets/0cb2ca1c-18bf-465d-96ad-331db9b5055b)
 
+8) `docker container ls or docker ps`
+
+![image](https://github.com/user-attachments/assets/6bb9d41b-2fb3-4f56-8438-e0bc6b40616f)
+
+9) `docker ps -a`
+
+![image](https://github.com/user-attachments/assets/9e7a298a-f64c-4ae9-b6d1-e952e0b415aa)
+
+
 
 
 
