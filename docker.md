@@ -46,6 +46,11 @@
 
 ![image](https://github.com/user-attachments/assets/0a11ec3e-13dd-4847-8f2f-58fd5ae73bec)
 
+13) `docker run -d docker/getting-started and docker ps`
+
+![image](https://github.com/user-attachments/assets/79fd04e8-4018-4751-814a-b676a73e2ec2)
+
+
 
 
 
