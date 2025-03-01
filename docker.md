@@ -14,9 +14,13 @@
 
 ![image](https://github.com/user-attachments/assets/71b586e0-8945-4b7e-8935-9fd5c9894160)
 
-5) `docker images` == updated
+5) `docker images` == updated command
 
 ![image](https://github.com/user-attachments/assets/466705bd-1f55-43fd-be1a-eed6d68b7f92)
+
+6) `docker rmi nginx` ==delete command
+
+![image](https://github.com/user-attachments/assets/d241ac4c-81ab-4e11-8d3b-82c863f789b4)
 
 
 
