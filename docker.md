@@ -22,6 +22,11 @@
 
 ![image](https://github.com/user-attachments/assets/d241ac4c-81ab-4e11-8d3b-82c863f789b4)
 
+7) `docker run hello-world`
+
+![image](https://github.com/user-attachments/assets/0cb2ca1c-18bf-465d-96ad-331db9b5055b)
+
+
 
 
 
