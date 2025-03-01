@@ -38,6 +38,15 @@
 
 ![image](https://github.com/user-attachments/assets/0faff37d-144a-4c16-870f-0d8769df09ac)
 
+11) `docker pull docker/getting-started`  -> it is used for pull the image in some website
+
+![image](https://github.com/user-attachments/assets/d383a086-32d9-45f9-8d6a-4235de0498bf)
+
+12) `docker image ls`
+
+![image](https://github.com/user-attachments/assets/0a11ec3e-13dd-4847-8f2f-58fd5ae73bec)
+
+
 
 
 
