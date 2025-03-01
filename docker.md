@@ -57,6 +57,9 @@
 15) `-p host_port:container-port` 
     `-p 41:80`
 
+16) `localhost:41`-> run in browser
+
+![image](https://github.com/user-attachments/assets/804be49a-e7c2-4ca7-bcaf-d99875cbc0fd)
 
 
 
