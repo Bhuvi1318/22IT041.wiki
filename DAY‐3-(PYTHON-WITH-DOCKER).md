@@ -5,3 +5,6 @@
 ![image](https://github.com/user-attachments/assets/1fad1887-931e-4754-a873-f4df6bae54e7)
 
 3) `docker login`
+
+![image](https://github.com/user-attachments/assets/e3c296f7-6c68-4442-971e-c79c1dd3055e)
+
