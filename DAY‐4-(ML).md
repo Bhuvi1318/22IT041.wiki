@@ -29,6 +29,11 @@ file name -> docker-pipeline
 
 ![image](https://github.com/user-attachments/assets/1ec283f5-3f24-4636-97f5-d9012597deee)
 
+output:
+
+![image](https://github.com/user-attachments/assets/b2d6cf9b-5486-49b4-b0dc-b8fa4d86e3cf)
+
+
 
 
 
