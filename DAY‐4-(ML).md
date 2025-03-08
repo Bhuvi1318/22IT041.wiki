@@ -23,4 +23,11 @@ ouput:
 ![image](https://github.com/user-attachments/assets/515a6b3e-9ead-4b4b-a54a-57f58b44e703)
 
 
+step 3: create a new file .github/workflows -> add file 
+
+file name -> docker-pipeline
+
+
+
+
 
