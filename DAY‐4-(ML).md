@@ -27,6 +27,9 @@ step 3: create a new file .github/workflows -> add file
 
 file name -> docker-pipeline
 
+![image](https://github.com/user-attachments/assets/1ec283f5-3f24-4636-97f5-d9012597deee)
+
+
 
 
 
