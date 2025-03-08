@@ -33,6 +33,13 @@ output:
 
 ![image](https://github.com/user-attachments/assets/b2d6cf9b-5486-49b4-b0dc-b8fa4d86e3cf)
 
+
+![image](https://github.com/user-attachments/assets/c933b6a0-e599-496a-9385-f8957d20a213)
+
+after go to settings and then click secret and varibles:
+add varible name in dockerhub username
+add secret in dockerhub password
+
 final ouput: 
 
 ![image](https://github.com/user-attachments/assets/bce61d9f-b2b9-4291-9a22-0df501172179)
